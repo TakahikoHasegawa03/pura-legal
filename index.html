@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - SkinMatch AI</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      font-size: 15px;
+      line-height: 1.8;
+      color: #333;
+      background: #fafafa;
+      padding: 0 16px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      padding: 48px 0 24px;
+      border-bottom: 1px solid #e8e8e8;
+      margin-bottom: 40px;
+    }
+    header h1 { font-size: 22px; font-weight: 700; color: #111; margin-bottom: 6px; }
+    header p { font-size: 13px; color: #888; }
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #111;
+      margin: 40px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #f0e8e6;
+    }
+    p { margin-bottom: 14px; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    li { margin-bottom: 6px; }
+    .data-item { margin-bottom: 24px; }
+    .data-item strong { display: block; margin-bottom: 4px; color: #555; }
+    a { color: #c17b74; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid #e8e8e8;
+      font-size: 13px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>プライバシーポリシー</h1>
+      <p>SkinMatch AI - 肌相性診断 &nbsp;|&nbsp; 最終更新: 2026年5月29日</p>
+    </header>
+
+    <p>本ポリシーは、SkinMatch AI（以下「本アプリ」）の運営者（以下「当社」）が収集する個人情報の種類、利用目的、第三者への提供、およびユーザーの権利について説明します。</p>
+
+    <h2>1. 収集するデータ</h2>
+
+    <div class="data-item">
+      <strong>顔写真</strong>
+      肌診断機能をご利用いただく際、カメラで撮影した顔写真を取得します。この画像は分析処理のためにOpenAI（後述）に送信されますが、当社のサーバーには保存されません。分析完了後、画像データは破棄されます。
+    </div>
+    <div class="data-item">
+      <strong>商品バーコード</strong>
+      バーコードスキャン機能をご利用いただく際、スキャンした商品のバーコード番号を取得します。
+    </div>
+    <div class="data-item">
+      <strong>肌プロフィール</strong>
+      オンボーディング時にご入力いただく肌タイプ、肌悩み、成分ウォッチリストなどの情報を収集します。これらはアプリの中核機能（相性スコアの算出）に使用します。
+    </div>
+    <div class="data-item">
+      <strong>スキャン履歴</strong>
+      実施した肌診断および商品スキャンの結果（スコア、日時など）を収集します。スコアの推移グラフや将来の肌予測に使用します。
+    </div>
+    <div class="data-item">
+      <strong>プッシュ通知トークン</strong>
+      プッシュ通知の送信を許可された場合に、デバイスの通知トークンを取得します。
+    </div>
+
+    <h2>2. 収集しないデータ</h2>
+    <ul>
+      <li><strong>本名:</strong> 表示名（任意入力）のみ収集します。本名の提供は不要です。</li>
+      <li><strong>決済情報:</strong> クレジットカード番号やその他の支払いデータは、当社が収集または保存することはありません。決済処理はAppleおよびRevenueCatが担います。</li>
+      <li><strong>正確な位置情報:</strong> 当社のアプリは位置情報を要求しません。GPS情報は取得しません。</li>
+    </ul>
+
+    <h2>3. データの利用目的</h2>
+    <ul>
+      <li>肌診断スコアおよび商品相性スコアの算出</li>
+      <li>スキャン履歴の表示および肌変化グラフの生成</li>
+      <li>ルーティン成分相性チェックの実行</li>
+      <li>プッシュ通知の送信（許可された場合のみ）</li>
+      <li>アプリの機能改善およびエラーの診断</li>
+    </ul>
+
+    <h2>4. 第三者への提供</h2>
+    <p>当社は、以下の第三者サービス提供者にデータを提供する場合があります。いずれも業務委託の範囲内での提供であり、第三者がデータを独自の目的で利用することはありません。</p>
+
+    <div class="data-item">
+      <strong>OpenAI</strong>
+      提供するデータ: 顔写真（肌診断時）、成分テキストデータ（商品スキャン時）<br>
+      目的: AIによる画像解析および成分適合性スコアの算出<br>
+      <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAIのプライバシーポリシー</a>
+    </div>
+    <div class="data-item">
+      <strong>Supabase</strong>
+      提供するデータ: 肌プロフィール、スキャン履歴、成分ウォッチリスト<br>
+      目的: データの保存および管理<br>
+      <a href="https://supabase.com/privacy" target="_blank">Supabaseのプライバシーポリシー</a>
+    </div>
+    <div class="data-item">
+      <strong>RevenueCat</strong>
+      提供するデータ: ユーザーID、サブスクリプションステータス<br>
+      目的: サブスクリプション管理および決済処理の連携<br>
+      <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCatのプライバシーポリシー</a>
+    </div>
+    <div class="data-item">
+      <strong>Expo（Expo Push Notifications）</strong>
+      提供するデータ: プッシュ通知トークン<br>
+      目的: プッシュ通知の配信<br>
+      <a href="https://expo.dev/privacy" target="_blank">Expoのプライバシーポリシー</a>
+    </div>
+
+    <h2>5. データの保持期間</h2>
+    <p>当社は、ユーザーが本アプリのアカウントを保有している間、収集したデータを保持します。</p>
+    <p>アカウントを削除する場合は、アプリ内のプロフィール画面から「アカウントを削除する」をタップしてください。この操作により、当社のサーバーに保存されているすべてのデータ（肌プロフィール、スキャン履歴、ウォッチリスト）が削除されます。アカウント削除後のデータ復元はできません。</p>
+
+    <h2>6. 個人情報保護法（APPI）への準拠</h2>
+    <p>当社は、個人情報の保護に関する法律（個人情報保護法、APPI）を遵守します。ユーザーは、当社が保有する自身の個人情報について、開示・訂正・削除・利用停止を請求する権利を有します。これらの請求は、下記のお問い合わせ先にご連絡ください。</p>
+
+    <h2>7. Cookieおよびトラッキング</h2>
+    <p>本アプリはウェブブラウザを通じたCookieを使用しません。アプリ内では、機能の提供に必要な最小限のローカルストレージのみを使用します（例: ログイン状態の保持）。</p>
+
+    <h2>8. 子どものプライバシー</h2>
+    <p>本アプリのApp Store年齢区分は4+ですが、サブスクリプション課金機能を含むため、13歳未満のお子様のご利用には保護者の同意が必要です。当社は、13歳未満のお子様から意図的に個人情報を収集することはありません。</p>
+
+    <h2>9. プライバシーポリシーの変更</h2>
+    <p>当社は、必要に応じて本ポリシーを変更することがあります。重要な変更がある場合は、アプリ内の通知またはメールでお知らせします。変更後も本アプリをご利用いただいた場合は、変更後のポリシーに同意したものとみなします。</p>
+
+    <h2>10. お問い合わせ</h2>
+    <p>本ポリシーに関するご質問、または個人情報の開示・訂正・削除のご請求は、以下までご連絡ください。</p>
+    <p>メールアドレス: <a href="mailto:t.hasegawa1997@gmail.com">t.hasegawa1997@gmail.com</a></p>
+
+    <footer>
+      <p>SkinMatch AI - 肌相性診断 &copy; 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
